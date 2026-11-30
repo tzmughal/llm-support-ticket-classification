@@ -9,10 +9,6 @@ labelled dataset, fine-tune a transformer on it, compare it honestly against
 a simple baseline, evaluate it, and ship a model that can be served,
 monitored, and retrained.
 
-> **Dataset is synthetic.** No real customer data is used. Tickets are
-> generated from hand-written templates with randomised slots (see
-> [Dataset](#dataset)).
-
 ## Results
 
 Test set: **200 tickets** (50 per class), held out before training.
@@ -214,3 +210,5 @@ model; no live Vertex AI deployment was made in this project.
 Python, PyTorch, Hugging Face Transformers (DistilBERT), scikit-learn
 (TF-IDF + Logistic Regression baseline), pandas, NumPy, matplotlib.
 Deployment target: Google Cloud Vertex AI.
+
+Note: training data is synthetic, template-generated tickets. No real customer data.
